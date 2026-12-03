@@ -1,7 +1,7 @@
 # Bài làm Applied AI
 
-Họ tên: (Sinh viên tự điền trước khi chốt bài)
-Mã sinh viên: (Sinh viên tự điền trước khi chốt bài)
+Họ tên: Dương Gia Huy
+Mã sinh viên: N24DTCN038
 Lớp: HCM-KS24-CNTT1
 Repository: https://github.com/HuyGia-Dev/HCM-KS24--CNTT1_AppliedAI_DanhGiaNangLuc
 Công cụ AI đã dùng (ví dụ ChatGPT, Gemini, Claude, Copilot): Antigravity (Gemini)
