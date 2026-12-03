@@ -29,4 +29,9 @@ public class LoanController {
     public LoanResponse returnBook(@PathVariable Long id) {
         return loanService.returnBook(id);
     }
+
+    @PostMapping("/{id}/renew")
+    public LoanResponse renew(@PathVariable Long id) {
+        return loanService.renew(id);
+    }
 }
